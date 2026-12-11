@@ -36,15 +36,12 @@
 <img src="https://skillicons.dev/icons?i=linux,github,vscode&theme=dark" height="40">
 </p>
 
-## 📊 GitHub Overview
+## 📊 GitHub Statistics
+
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Guibe41&show_icons=true&hide_border=true&bg_color=0d1117&title_color=9FE870&icon_color=9FE870&text_color=c9d1d9&rank_icon=github">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guibe41&layout=compact&hide_border=true&bg_color=0d1117&title_color=9FE870&text_color=c9d1d9">
-
+  <img width="49%" src="./profile/stats.svg">
+  <img width="49%" src="./profile/top-langs.svg">
 </div>
-
 
 ## 🔥 Contribution Streak
 
