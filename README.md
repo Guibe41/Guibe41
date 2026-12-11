@@ -9,14 +9,14 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 - 🌱 I'm starting my journey in programming.
 - 🐍 Currently learning **Python**.
 - 💻 Interested in software development, customization and technology.
 - 🚀 Building personal projects and exploring new ideas.
 
-## ⚡ Technologies
+##  Technologies
 
 **Currently Learning**
 
