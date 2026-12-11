@@ -1,15 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=160&section=header&text=END&fontSize=60&fontColor=9FE870&fontAlignY=45&desc=DEVELOPMENT%20%7C%20CREATIVITY%20%7C%20LEARNING&descSize=13&descColor=ffffff&descAlignY=75" width="100%">
-
-# End
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=160&section=header&text=END&fontSize=60&fontColor=9FE870&fontAlignY=50" width="100%">
 
 ### Beginner Developer 🐍
-
-*Starting my journey into programming, one project at a time.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Guibe41-9FE870?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Guibe41)
 
 </div>
 
@@ -19,28 +13,36 @@
 
 - 🌱 I'm starting my journey in programming.
 - 🐍 Currently learning **Python**.
-- 💻 Interested in software, customization and technology.
-- 🚀 Building personal projects and learning along the way.
+- 💻 Interested in software development, customization and technology.
+- 🚀 Building personal projects and exploring new ideas.
 
 ## ⚡ Technologies
 
-**Currently learning**
+**Currently Learning**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python&theme=dark" height="45">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45">
 </p>
 
 **Tools & Environment**
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,github,vscode&theme=dark" height="40">
+  <img src="https://skillicons.dev/icons?i=linux,github,vscode&theme=dark" height="40">
+</p>
+
+## 🎯 Languages I Want to Learn
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,rust&theme=dark" height="45">
 </p>
 
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="./profile/stats.svg">
-  <img width="49%" src="./profile/top-langs.svg">
+
+<img width="49%" src="./profile/stats.svg">
+<img width="49%" src="./profile/top-langs.svg">
+
 </div>
 
 ## 🔥 Contribution Streak
